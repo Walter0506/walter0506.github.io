@@ -17,6 +17,8 @@
   .lead { font-size: 1.15rem; margin-top: 0; }
   .back { margin: 0 0 1.25rem; font-size: 1rem; }
   .back a { display: inline-block; padding: .55rem .2rem; }
+  /* 2.20.22: the greeting at the top. One short line, so the apps list stays on the first screen. */
+  .greet { margin: .1rem 0 .6rem; font-size: 1.05rem; }
   .download { display: block; margin: 1.5rem 0 .5rem; padding: 1.15rem 1rem; text-align: center;
               font-size: 1.4rem; font-weight: 700; color: #fff; background: #0b3d91;
               border-radius: .6rem; text-decoration: none; }
@@ -47,6 +49,7 @@
 <body>
 <main>
 <h1>Apps by Walter Cano</h1>
+<p class="greet" id="greet">Hello, and thank you for visiting my site.</p>
 <p class="lead">Apps I make for Android. Each one has its own page here, with the download, what it
 does, and every version released so far.</p>
 
@@ -65,6 +68,24 @@ does, and every version released so far.</p>
 <p class="meta">Looking for the Parekoy download that used to be on this address? It is on the
 Parekoy page: <a href="/parekoy/">walter0506.github.io/parekoy/</a>.</p>
 </main>
+<script>
+/* 2.20.22: greet the visitor by their own clock, in their browser. The paragraph above is the
+   static line: with scripts off, or if the clock cannot be read, it stays as it is. No live
+   region, so a screen reader reads it once, in place. */
+(function () {
+  var el = document.getElementById('greet');
+  if (!el) return;
+  var h;
+  try { h = new Date().getHours(); } catch (e) { return; }
+  if (typeof h !== 'number' || isNaN(h) || h < 0 || h > 23) return;
+  var hello;
+  if (h < 5) hello = 'Still up? Good night';          /* the small hours */
+  else if (h < 12) hello = 'Good morning';
+  else if (h < 17) hello = 'Good afternoon';
+  else hello = 'Good evening';
+  el.textContent = hello + ', and thank you for visiting my site.';
+})();
+</script>
 
 <footer>
 <p><a href="/privacy.html">Privacy policy</a> &middot;
