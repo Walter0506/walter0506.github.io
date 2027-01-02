@@ -56,7 +56,7 @@
 requests, a queue, bingo, and announcements, in the channel you already use.</p>
 
 <a class="download" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest.apk">Download Parekoy</a>
-<p class="meta">Version 2.20.24, 2 January 2027. Android 7.0 or newer. Free.</p>
+<p class="meta">Version 2.20.25, 2 January 2027. Android 7.0 or newer. Free.</p>
 <p class="meta">That one works on every phone, about 122 MB. If you would rather have the smaller
 file:</p>
 <p class="pair"><a class="download small" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest-arm64-v8a.apk">Download 64-bit</a></p>
@@ -65,8 +65,17 @@ file:</p>
 about 68 MB. Each of these three links downloads the file itself, and each one always gives you the
 newest version.</p>
 
-<h2>What is new in 2.20.24</h2>
+<h2>What is new in 2.20.25</h2>
 <ul>
+  <li>A TV channel that finishes stops instead of starting over. When a stream ended, the player took
+  it for a dropped connection and opened it again, so a channel that reached the end of its content
+  replayed from the beginning. A channel that ends cleanly now stops, and a channel that really drops
+  still reconnects and says so in the log.</li>
+  <li>No address or token is shown anywhere it can be seen. The status, the now-playing line, a
+  could-not-play message and the log all cut an address back to its host and path, so the auth
+  details an IPTV link carries in its query string never appear. Links the bot shares on purpose are
+  not touched.</li>
+  <li>A channel that has video and no audio says so in plain words instead of ffmpeg's own line.</li>
   <li>IPTV channels that answer with a DASH manifest (.mpd) play now. The link was being read as a
   web page and handed to the downloader, which cannot read a manifest, so the channel ended as
   "no audio found at that link" even though the link was fine. A manifest is a stream and is opened
@@ -188,6 +197,7 @@ straight from the release it came from: the plain download is the one that works
 64-bit and 32-bit are the smaller files where that version had them. The oldest versions were
 released before the smaller files existed.</p>
 <ul class="versions">
+  <li>Version 2.20.24, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.24/Parekoy-2.20.24-vc293.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.24/Parekoy-2.20.24-vc293_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.24/Parekoy-2.20.24-vc293_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.23, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.23/Parekoy-2.20.23-vc292.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.23/Parekoy-2.20.23-vc292_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.23/Parekoy-2.20.23-vc292_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.22, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.22/Parekoy-2.20.22-vc291.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.22/Parekoy-2.20.22-vc291_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.22/Parekoy-2.20.22-vc291_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.21, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290_armeabi-v7a.apk">32-bit</a></li>
