@@ -53,7 +53,7 @@
 requests, a queue, bingo, and announcements, in the channel you already use.</p>
 
 <a class="download" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest.apk">Download Parekoy</a>
-<p class="meta">Version 2.20.17, 2 January 2027. Android 7.0 or newer. Free.</p>
+<p class="meta">Version 2.20.18, 2 January 2027. Android 7.0 or newer. Free.</p>
 <p class="meta">That one works on every phone, about 122 MB. If you would rather have the smaller
 file:</p>
 <p class="pair"><a class="download small" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest-arm64-v8a.apk">Download 64-bit</a></p>
@@ -62,7 +62,14 @@ file:</p>
 about 68 MB. Each of these three links downloads the file itself, and each one always gives you the
 newest version.</p>
 
-<h2>What is new in 2.20.17</h2>
+<h2>What is new in 2.20.18</h2>
+<ul>
+  <li>Beat matching now works on real songs. The next song is downloaded and decoded a minute before
+  it is needed, so its tempo is read from thirty seconds of its own audio instead of the last few
+  seconds, and a tempo is only accepted when the recent readings agree on it. A song someone asks
+  for waits for the next beat (under a second) and blends in on it.</li>
+  <li>Every join still says in the log what tempo each song was and what it did.</li>
+
 <ul>
   <li>Beat matching works now. It was reading the tempo four times less finely than it needed to, so
   a 120 BPM song came out as 60 and the tempo match gave up at every join, without saying anything.
@@ -135,6 +142,7 @@ straight from the release it came from: the plain download is the one that works
 64-bit and 32-bit are the smaller files where that version had them. The oldest versions were
 released before the smaller files existed.</p>
 <ul class="versions">
+  <li>Version 2.20.17, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.17/Parekoy-2.20.17-vc286.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.17/Parekoy-2.20.17-vc286_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.17/Parekoy-2.20.17-vc286_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.16, 1 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.16/Parekoy-2.20.16-vc285.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.16/Parekoy-2.20.16-vc285_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.16/Parekoy-2.20.16-vc285_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.15, 1 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.15/Parekoy-2.20.15-vc284.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.15/Parekoy-2.20.15-vc284_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.15/Parekoy-2.20.15-vc284_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.14, 31 December 2026. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.14/Parekoy-2.20.14-vc283.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.14/Parekoy-2.20.14-vc283_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.14/Parekoy-2.20.14-vc283_armeabi-v7a.apk">32-bit</a></li>
