@@ -53,7 +53,7 @@
 requests, a queue, bingo, and announcements, in the channel you already use.</p>
 
 <a class="download" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest.apk">Download Parekoy</a>
-<p class="meta">Version 2.20.21, 2 January 2027. Android 7.0 or newer. Free.</p>
+<p class="meta">Version 2.20.22, 2 January 2027. Android 7.0 or newer. Free.</p>
 <p class="meta">That one works on every phone, about 122 MB. If you would rather have the smaller
 file:</p>
 <p class="pair"><a class="download small" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest-arm64-v8a.apk">Download 64-bit</a></p>
@@ -62,8 +62,17 @@ file:</p>
 about 68 MB. Each of these three links downloads the file itself, and each one always gives you the
 newest version.</p>
 
-<h2>What is new in 2.20.21</h2>
+<h2>What is new in 2.20.22</h2>
 <ul>
+  <li>Seventeen fixes from a sweep of the whole app. The last places that still used something Android 7
+  does not have no longer close the app; a schedule can no longer wipe itself or forget the songs it had
+  left; a save that fails now says so instead of claiming it worked (the schedule, the server list, the
+  proxy, the equalizer, the language, feedback); the channel changelog is current again; a locked channel
+  and a nickname change no longer say they happened when they did not; the automatic backup and an
+  Ahangify sign-in now say in the log when they cannot be written.</li>
+  <li>The join starts where the song really ends: the fade is cued from the audio instead of from the
+  silence a downloaded file carries at its end, and the song coming in reaches full level almost at once
+  while the one going out rides down across the whole overlap.</li>
   <li>Android 7 fixes across the app. Joining a list of names into one line (which the bot does in its
   replies, in song matching, in the Premium panel and in Bingo) used something Android 7 does not have,
   so it closed the app; the same was true of reading the IPTV folder. A schedule file that could not be
@@ -160,6 +169,7 @@ straight from the release it came from: the plain download is the one that works
 64-bit and 32-bit are the smaller files where that version had them. The oldest versions were
 released before the smaller files existed.</p>
 <ul class="versions">
+  <li>Version 2.20.21, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.20, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.20/Parekoy-2.20.20-vc289.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.20/Parekoy-2.20.20-vc289_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.20/Parekoy-2.20.20-vc289_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.19, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.19/Parekoy-2.20.19-vc288.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.19/Parekoy-2.20.19-vc288_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.19/Parekoy-2.20.19-vc288_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.18, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.18/Parekoy-2.20.18-vc287.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.18/Parekoy-2.20.18-vc287_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.18/Parekoy-2.20.18-vc287_armeabi-v7a.apk">32-bit</a></li>
