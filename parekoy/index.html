@@ -56,7 +56,7 @@
 requests, a queue, bingo, and announcements, in the channel you already use.</p>
 
 <a class="download" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest.apk">Download Parekoy</a>
-<p class="meta">Version 2.20.22, 2 January 2027. Android 7.0 or newer. Free.</p>
+<p class="meta">Version 2.20.23, 2 January 2027. Android 7.0 or newer. Free.</p>
 <p class="meta">That one works on every phone, about 122 MB. If you would rather have the smaller
 file:</p>
 <p class="pair"><a class="download small" href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/latest/download/Parekoy-latest-arm64-v8a.apk">Download 64-bit</a></p>
@@ -65,8 +65,16 @@ file:</p>
 about 68 MB. Each of these three links downloads the file itself, and each one always gives you the
 newest version.</p>
 
-<h2>What is new in 2.20.22</h2>
+<h2>What is new in 2.20.23</h2>
 <ul>
+  <li>The join lands on a beat now. Parekoy measures each song's tempo and where its first beat sits,
+  once, and keeps that with the song. The mix then starts on a beat of the song going out, with a whole
+  number of beats of overlap, so both ends of the fade are on beats. A song whose tempo cannot be read
+  with confidence keeps the old join. Typing grid in the channel shows a song's grid, and grid x2 or grid /2 corrects a tempo
+  that was read at the wrong octave.</li>
+  <li>With no grid the overlap no longer shrinks to a second. It stays as long as your crossfade, and
+  never under four seconds, so a song that fades out at its end no longer leaves a quiet patch before
+  the next song comes in.</li>
   <li>Seventeen fixes from a sweep of the whole app. The last places that still used something Android 7
   does not have no longer close the app; a schedule can no longer wipe itself or forget the songs it had
   left; a save that fails now says so instead of claiming it worked (the schedule, the server list, the
@@ -172,6 +180,7 @@ straight from the release it came from: the plain download is the one that works
 64-bit and 32-bit are the smaller files where that version had them. The oldest versions were
 released before the smaller files existed.</p>
 <ul class="versions">
+  <li>Version 2.20.22, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.22/Parekoy-2.20.22-vc291.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.22/Parekoy-2.20.22-vc291_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.22/Parekoy-2.20.22-vc291_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.21, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.21/Parekoy-2.20.21-vc290_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.20, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.20/Parekoy-2.20.20-vc289.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.20/Parekoy-2.20.20-vc289_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.20/Parekoy-2.20.20-vc289_armeabi-v7a.apk">32-bit</a></li>
   <li>Version 2.20.19, 2 January 2027. <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.19/Parekoy-2.20.19-vc288.apk">Download</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.19/Parekoy-2.20.19-vc288_arm64-v8a.apk">64-bit</a> &middot; <a href="https://github.com/Walter0506/PareKoy-Music-Bot.apk/releases/download/2.20.19/Parekoy-2.20.19-vc288_armeabi-v7a.apk">32-bit</a></li>
