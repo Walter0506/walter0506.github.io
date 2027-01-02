@@ -18,6 +18,8 @@
   .lead { font-size: 1.15rem; margin-top: 0; }
   .back { margin: 0 0 1.25rem; font-size: 1rem; }
   .back a { display: inline-block; padding: .55rem .2rem; }
+  /* 2.20.22: the greeting at the top. One short paragraph, so it does not push the download down. */
+  .greet { margin: .15rem 0 .9rem; font-size: 1.05rem; }
   .download { display: block; margin: 1.5rem 0 .5rem; padding: 1.15rem 1rem; text-align: center;
               font-size: 1.4rem; font-weight: 700; color: #fff; background: #0b3d91;
               border-radius: .6rem; text-decoration: none; }
@@ -49,6 +51,7 @@
 <main>
 <p class="back"><a href="/">&larr; All apps</a></p>
 <h1>Parekoy Music Bot</h1>
+<p class="greet" id="greet">Hello, and thank you for visiting my site.</p>
 <p class="lead">Parekoy runs a music bot on your TeamTalk server from your Android phone: songs and
 requests, a queue, bingo, and announcements, in the channel you already use.</p>
 
@@ -236,6 +239,25 @@ account. The <a href="/parekoy/privacy.html">privacy policy</a> has the whole pi
 feedback and suggestions from inside the app.</p>
 
 </main>
+<script>
+/* 2.20.22: greet the visitor by their own clock, in their browser. The paragraph above is the
+   static line: with scripts off, or if the clock cannot be read, it stays as it is. No live
+   region, so a screen reader reads it once, in place, like the rest of the page. */
+(function () {
+  var el = document.getElementById('greet');
+  if (!el) return;
+  var h;
+  try { h = new Date().getHours(); } catch (e) { return; }
+  if (typeof h !== 'number' || isNaN(h) || h < 0 || h > 23) return;
+  var hello;
+  if (h < 5) hello = 'Still up? Good night';          /* the small hours */
+  else if (h < 12) hello = 'Good morning';
+  else if (h < 17) hello = 'Good afternoon';
+  else hello = 'Good evening';
+  el.textContent = hello + ', and thank you for visiting my site.';
+})();
+</script>
+</body>
 
 <footer>
 <p><a href="/parekoy/privacy.html">Privacy policy</a> &middot;
